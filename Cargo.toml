@@ -19,7 +19,7 @@ log = "0.4"
 egui_demo_lib = "0.37"
 
 [target.'cfg(not(target_os = "android"))'.dependencies.eframe]
-version = "0.37"
+version = "0.38"
 default-features = true
 
 [target.'cfg(target_os = "android")'.dependencies.android_logger]
